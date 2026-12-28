@@ -1,0 +1,10 @@
+{
+  "version": "0.8.0",
+  "pub_date": "2026-12-28T20:22:48.380Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://raw.githubusercontent.com/EzzMan4ik/linguo-phone/windows/LinguoAI-0.8.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWDVsUEF5NXMyWWVCU0lyeWlyRTZWRi9VTy9iTVRqTmdTZFRNQnNkb3JNbFYzdGJCemlLTTRGT0g1S0hIL1d3UGNtOTdNT0JDeGduQ3N3OEVaRHRvYjhnSXdvdlFHeHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg5MzY4CWZpbGU6TGluZ3VvQUktMC44LjAtc2V0dXAuZXhlCm95TUpzZWlZbDhqNC9JSkI3aklQWmRPVzVjdzNMUUhNTGVHTkwrWjZ1UncvNlFXSUtTc2lGUVdGcCtyNklvUWRkN1ZsQXA4d2djQUxVZUQyaDRHOERRPT0K"
+    }
+  }
+}

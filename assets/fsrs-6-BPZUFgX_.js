@@ -1,0 +1,1 @@
+export{i as FSRS6Model,f as migrateFSRS6Parameters}from"./index-IatotGWp.js";

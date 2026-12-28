@@ -1,13 +1,13 @@
 {
   "name": "Linguo AI",
   "short_name": "Linguo AI",
-  "description": "English from B2 to C1",
-  "lang": "en",
+  "description": "Английский от B2 до C1",
+  "lang": "ru",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f6f6fb",
-  "theme_color": "#f6f6fb",
+  "background_color": "#eaf3f8",
+  "theme_color": "#2455f4",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },

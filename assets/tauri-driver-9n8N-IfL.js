@@ -1,0 +1,1 @@
+import{D as e}from"./index-CxLxwU6L.js";var t={select:(t,n=[])=>e(`db_select`,{sql:t,params:n}),batch:t=>e(`db_batch`,{statements:t.map(({sql:e,params:t=[]})=>({sql:e,params:t}))})};export{t as tauriDriver};

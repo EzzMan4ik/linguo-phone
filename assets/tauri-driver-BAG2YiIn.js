@@ -1,1 +1,0 @@
-import{n}from"./index-IatotGWp.js";var t={select:(t,e=[])=>n(`db_select`,{sql:t,params:e}),batch:t=>n(`db_batch`,{statements:t.map(({sql:n,params:t=[]})=>({sql:n,params:t}))})};export{t as tauriDriver};
